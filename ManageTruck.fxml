@@ -1,0 +1,164 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<?import de.jensd.fx.glyphs.fontawesome.FontAwesomeIcon?>
+<?import javafx.scene.control.Button?>
+<?import javafx.scene.control.ComboBox?>
+<?import javafx.scene.control.Label?>
+<?import javafx.scene.control.TableColumn?>
+<?import javafx.scene.control.TableView?>
+<?import javafx.scene.control.TextField?>
+<?import javafx.scene.layout.AnchorPane?>
+<?import javafx.scene.layout.BorderPane?>
+<?import javafx.scene.layout.StackPane?>
+<?import javafx.scene.shape.Circle?>
+<?import javafx.scene.shape.Line?>
+<?import javafx.scene.text.Font?>
+
+<StackPane maxHeight="-Infinity" maxWidth="-Infinity" minHeight="-Infinity" minWidth="-Infinity" prefHeight="600.0" prefWidth="1100.0" xmlns="http://javafx.com/javafx/24.0.1" xmlns:fx="http://javafx.com/fxml/1" fx:controller="billingmanagementsystemfx.ManageTruckController">
+   <children>
+      <AnchorPane prefHeight="200.0" prefWidth="200.0">
+         <children>
+            <BorderPane layoutX="144.0" layoutY="64.0" prefHeight="600.0" prefWidth="1100.0" AnchorPane.bottomAnchor="0.0" AnchorPane.leftAnchor="0.0" AnchorPane.rightAnchor="0.0" AnchorPane.topAnchor="0.0">
+               <top>
+                  <AnchorPane prefHeight="40.0" prefWidth="1100.0" stylesheets="@../designBMS/MainForm.css" BorderPane.alignment="CENTER">
+                     <children>
+                        <AnchorPane layoutX="-58.0" layoutY="-86.0" prefHeight="40.0" prefWidth="214.0" styleClass="leftpanelBG" stylesheets="@../designBMS/MainForm.css" AnchorPane.bottomAnchor="0.0" AnchorPane.leftAnchor="0.0" AnchorPane.topAnchor="0.0">
+                           <children>
+                              <Label layoutX="21.0" layoutY="11.0" text="Billing Management System" textFill="WHITE">
+                                 <font>
+                                    <Font size="13.0" />
+                                 </font>
+                              </Label>
+                           </children>
+                        </AnchorPane>
+                        <Circle fill="#306090" layoutX="1012.0" layoutY="22.0" radius="13.0" stroke="#aeaeae" strokeType="INSIDE" AnchorPane.rightAnchor="75.0" />
+                        <Label layoutX="1036.0" layoutY="13.0" text="Active" AnchorPane.rightAnchor="31.0" />
+                        <Circle fill="#24c756" layoutX="1081.0" layoutY="22.0" radius="5.0" stroke="BLACK" strokeType="INSIDE" AnchorPane.rightAnchor="14.0" />
+                        <Label layoutX="860.0" layoutY="14.0" text="Welcome" AnchorPane.rightAnchor="190.0" />
+                        <Label layoutX="935.0" layoutY="14.0" text="ADMIN" AnchorPane.rightAnchor="125.0" />
+                        <Label fx:id="managetruck_date" layoutX="756.0" layoutY="14.0" text="MM:DD:YYYY" AnchorPane.rightAnchor="273.0" />
+                        <Label layoutX="233.0" layoutY="11.0" styleClass="header-1" stylesheets="@../designBMS/MainForm.css" text="Manage Truck" AnchorPane.leftAnchor="233.0" AnchorPane.topAnchor="11.0" />
+                     </children>
+                  </AnchorPane>
+               </top>
+               <left>
+                  <AnchorPane prefHeight="560.0" prefWidth="214.0" styleClass="leftpanelBG" stylesheets="@../designBMS/MainForm.css" BorderPane.alignment="CENTER">
+                     <children>
+                        <FontAwesomeIcon fill="WHITE" glyphName="USER" layoutX="83.0" layoutY="65.0" selectionFill="#212121" size="5em" text="" />
+                        <Label layoutX="23.0" layoutY="85.0" text="Admin ID:" textFill="WHITE" />
+                        <Label fx:id="nav_adminID" layoutX="83.0" layoutY="84.0" prefHeight="17.0" prefWidth="117.0" text="1" textFill="WHITE">
+                           <font>
+                              <Font name="System Bold" size="13.0" />
+                           </font>
+                        </Label>
+                        <Label layoutX="21.0" layoutY="110.0" text="Username:" textFill="WHITE" />
+                        <Label fx:id="nav_username" layoutX="83.0" layoutY="109.0" prefHeight="17.0" prefWidth="117.0" text="admin" textFill="WHITE">
+                           <font>
+                              <Font name="System Bold" size="13.0" />
+                           </font>
+                        </Label>
+                        <Line endX="88.0" layoutX="113.0" layoutY="152.0" startX="-100.0" stroke="WHITE" />
+                        <Label layoutX="13.0" layoutY="162.0" text="Feature" textFill="WHITE" />
+                        <Button fx:id="dashboard_btn" layoutX="7.0" layoutY="187.0" mnemonicParsing="false" onAction="#switchForm" prefHeight="40.0" prefWidth="200.0" styleClass="leftpanel-btn" stylesheets="@../designBMS/MainForm.css" text="Dashboard">
+                           <graphic>
+                              <FontAwesomeIcon glyphName="DASHBOARD" size="1.5em" />
+                           </graphic>
+                        </Button>
+                        <Button fx:id="manageClient_btn" layoutX="7.0" layoutY="237.0" mnemonicParsing="false" onAction="#switchForm" prefHeight="40.0" prefWidth="200.0" styleClass="leftpanel-btn" stylesheets="@../designBMS/MainForm.css" text="Manage Client">
+                           <graphic>
+                              <FontAwesomeIcon glyphName="USER_MD" size="1.5em" />
+                           </graphic>
+                        </Button>
+                        <Button fx:id="manageTrucks_btn" layoutX="7.0" layoutY="285.0" mnemonicParsing="false" onAction="#switchForm" prefHeight="40.0" prefWidth="200.0" styleClass="leftpanel-btn" stylesheets="@../designBMS/MainForm.css" text="Manage Trucks">
+                           <graphic>
+                              <FontAwesomeIcon glyphName="TRUCK" size="1.5em" />
+                           </graphic>
+                        </Button>
+                        <Button fx:id="manageBilling_btn" layoutX="7.0" layoutY="335.0" mnemonicParsing="false" onAction="#switchForm" prefHeight="40.0" prefWidth="200.0" styleClass="leftpanel-btn" stylesheets="@../designBMS/MainForm.css" text="Manage Billing">
+                           <graphic>
+                              <FontAwesomeIcon glyphName="CLIPBOARD" size="1.5em" />
+                           </graphic>
+                        </Button>
+                        <Button fx:id="generateBilling_btn" layoutX="7.0" layoutY="387.0" mnemonicParsing="false" onAction="#switchForm" prefHeight="40.0" prefWidth="200.0" styleClass="leftpanel-btn" stylesheets="@../designBMS/MainForm.css" text="Generate Billing">
+                           <graphic>
+                              <FontAwesomeIcon glyphName="CREDIT_CARD" size="1.5em" />
+                           </graphic>
+                        </Button>
+                        <Label layoutX="13.0" layoutY="435.0" text="Click Here to Log out" textFill="WHITE" />
+                        <Button fx:id="logOut_btn" layoutX="7.0" layoutY="460.0" mnemonicParsing="false" onAction="#logOut" prefHeight="40.0" prefWidth="200.0" styleClass="leftpanel-btn" stylesheets="@../designBMS/MainForm.css" text="Logout">
+                           <graphic>
+                              <FontAwesomeIcon glyphName="COGS" size="1.5em" />
+                           </graphic>
+                        </Button>
+                     </children>
+                  </AnchorPane>
+               </left>
+               <center>
+                  <AnchorPane prefHeight="200.0" prefWidth="200.0" BorderPane.alignment="CENTER">
+                     <children>
+                        <AnchorPane fx:id="dashboard_form" prefHeight="560.0" prefWidth="886.0">
+                           <children>
+                              <AnchorPane layoutX="14.0" layoutY="14.0" prefHeight="533.0" prefWidth="356.0" styleClass="dashboardBg" stylesheets="@../designBMS/MainForm.css">
+                                 <children>
+                                    <Label layoutX="14.0" layoutY="14.0" styleClass="header-1" stylesheets="@../designBMS/MainForm.css" text="Truck's Information">
+                                       <font>
+                                          <Font size="14.0" />
+                                       </font>
+                                    </Label>
+                                    <TextField fx:id="textfielld_plateNumber" layoutX="134.0" layoutY="117.0" prefHeight="32.0" prefWidth="189.0" />
+                                    <Label layoutX="31.0" layoutY="121.0" prefHeight="24.0" prefWidth="86.0" text="Plate Number">
+                                       <font>
+                                          <Font size="13.0" />
+                                       </font>
+                                    </Label>
+                                    <Label layoutX="32.0" layoutY="170.0" prefHeight="24.0" prefWidth="86.0" text="Truck Type">
+                                       <font>
+                                          <Font size="13.0" />
+                                       </font>
+                                    </Label>
+                                    <Button fx:id="addTruck_btn" layoutX="39.0" layoutY="281.0" mnemonicParsing="false" onAction="#addTruck" prefHeight="47.0" prefWidth="126.0" styleClass="crud-btn" stylesheets="@../designBMS/MainForm.css" text="ADD" />
+                                    <Button fx:id="updateTruck_btn" layoutX="192.0" layoutY="281.0" mnemonicParsing="false" onAction="#updateTruck" prefHeight="47.0" prefWidth="126.0" styleClass="crud-btn" stylesheets="@../designBMS/MainForm.css" text="UPDATE" />
+                                    <Button fx:id="deleteTruck_btn" layoutX="115.0" layoutY="363.0" mnemonicParsing="false" onAction="#deleteTruck" prefHeight="47.0" prefWidth="126.0" styleClass="crud-btn" stylesheets="@../designBMS/MainForm.css" text="DELETE" />
+                                    <ComboBox fx:id="comb_truckType" layoutX="134.0" layoutY="170.0" prefHeight="31.0" prefWidth="188.0" visibleRowCount="3" />
+                                 </children>
+                              </AnchorPane>
+                              <AnchorPane layoutX="384.0" layoutY="14.0" prefHeight="156.0" prefWidth="489.0" styleClass="dashboardBg" stylesheets="@../designBMS/MainForm.css" AnchorPane.leftAnchor="384.0" AnchorPane.rightAnchor="13.0" AnchorPane.topAnchor="14.0">
+                                 <children>
+                                    <AnchorPane layoutX="18.0" layoutY="14.0" prefHeight="126.0" prefWidth="458.0" styleClass="no-oftrucks" stylesheets="@../designBMS/MainForm.css">
+                                       <children>
+                                          <Label fx:id="dashboard_TP" alignment="CENTER_RIGHT" layoutX="300.0" layoutY="17.0" prefHeight="17.0" prefWidth="134.0" text="0" textFill="WHITE">
+                                             <font>
+                                                <Font size="14.0" />
+                                             </font>
+                                          </Label>
+                                          <Label alignment="CENTER" layoutX="283.0" layoutY="77.0" prefHeight="17.0" prefWidth="134.0" text="Total Trucks" textFill="WHITE">
+                                             <font>
+                                                <Font size="14.0" />
+                                             </font>
+                                          </Label>
+                                          <FontAwesomeIcon fill="WHITE" glyphName="TRUCK" layoutX="38.0" layoutY="84.0" size="5em" />
+                                       </children>
+                                    </AnchorPane>
+                                 </children>
+                              </AnchorPane>
+                              <AnchorPane layoutX="387.0" layoutY="178.0" prefHeight="368.0" prefWidth="486.0" styleClass="dashboardBg" stylesheets="@../designBMS/MainForm.css" AnchorPane.bottomAnchor="14.0" AnchorPane.leftAnchor="387.0" AnchorPane.rightAnchor="13.0" AnchorPane.topAnchor="178.0">
+                                 <children>
+                                    <TableView fx:id="table_trucks" layoutX="14.0" layoutY="14.0" prefHeight="347.0" prefWidth="458.0">
+                                       <columns>
+                                          <TableColumn fx:id="col_id" prefWidth="151.0" text="Truck ID" />
+                                          <TableColumn fx:id="col_plateNumber" prefWidth="153.0" text="Truck Plate Number" />
+                                          <TableColumn fx:id="col_trucktype" minWidth="0.0" prefWidth="153.0" text="Truck Type" />
+                                       </columns>
+                                    </TableView>
+                                 </children>
+                              </AnchorPane>
+                           </children>
+                        </AnchorPane>
+                     </children>
+                  </AnchorPane>
+               </center>
+            </BorderPane>
+         </children>
+      </AnchorPane>
+   </children>
+</StackPane>
